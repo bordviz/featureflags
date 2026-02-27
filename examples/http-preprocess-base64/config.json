@@ -1,0 +1,14 @@
+{
+  "version": "1",
+  "flags": {
+    "new_checkout": {
+      "key": "new_checkout",
+      "enabled": true,
+      "rule": {
+        "rollout_percentage": 10,
+        "allowlist": ["vip-1"],
+        "denylist": []
+      }
+    }
+  }
+}
